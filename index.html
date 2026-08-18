@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLEARA Water | Pure. Fresh. Clear.</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#111;background:#fff}
+:root{--red:#c90016;--dark:#111;--light:#f7f7f7}
+
+nav{
+position:fixed;top:0;width:100%;z-index:10;
+background:rgba(255,255,255,.95);
+border-bottom:1px solid #eee
+}
+.nav{
+max-width:1150px;margin:auto;height:72px;
+display:flex;align-items:center;justify-content:space-between;
+padding:0 20px
+}
+.logo{font-size:29px;font-weight:900;letter-spacing:2px;color:var(--red)}
+.logo span{color:#111}
+nav a{color:#111;text-decoration:none;margin-left:25px;font-weight:bold}
+nav a:hover{color:var(--red)}
+
+.hero{
+min-height:100vh;padding:120px 8% 70px;
+display:flex;align-items:center;justify-content:space-between;
+gap:50px;
+background:linear-gradient(135deg,#fff 55%,#fff0f2)
+}
+.hero-text{max-width:600px}
+.badge{
+display:inline-block;background:#ffe3e7;color:var(--red);
+padding:9px 18px;border-radius:30px;font-weight:bold;
+margin-bottom:20px
+}
+h1{font-size:clamp(48px,8vw,90px);line-height:.95;margin-bottom:25px}
+h1 span{color:var(--red)}
+.hero p{font-size:19px;color:#666;line-height:1.7;margin-bottom:30px}
+.btn{
+display:inline-block;padding:14px 27px;border-radius:30px;
+text-decoration:none;font-weight:bold;margin-right:10px
+}
+.red{background:var(--red);color:white}
+.white{background:white;color:#111;border:1px solid #ddd}
+
+.bottle{
+width:380px;height:500px;
+display:flex;justify-content:center;align-items:center;
+background:linear-gradient(145deg,#fff,#eee);
+border-radius:45% 45% 30px 30px;
+box-shadow:0 30px 60px #0002;
+padding:20px
+}
+.bottle img{width:100%;height:100%;object-fit:contain}
+
+section{padding:90px 8%}
+.title{text-align:center;margin-bottom:45px}
+.title small{color:var(--red);font-weight:bold;letter-spacing:2px}
+.title h2{font-size:48px;margin:10px 0}
+.title p{color:#666}
+
+.products{background:var(--light)}
+.grid{
+max-width:1050px;margin:auto;
+display:grid;grid-template-columns:repeat(2,1fr);gap:30px
+}
+.card{
+background:white;padding:30px;border-radius:25px;
+border:1px solid #eee;transition:.3s
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 45px #0001}
+.card-img{height:270px;text-align:center}
+.card-img img{height:100%;max-width:100%;object-fit:contain}
+.card h3{font-size:26px;margin-top:20px}
+.card p{color:#666;margin:8px 0}
+.price{font-size:30px;color:var(--red);font-weight:900;margin:15px 0}
+
+.about{
+max-width:1050px;margin:auto;
+display:grid;grid-template-columns:1fr 1fr;gap:70px;
+align-items:center
+}
+.about h2{font-size:50px;margin:12px 0 20px}
+.about p{color:#666;line-height:1.8;margin-bottom:15px}
+.feature{margin:15px 0;font-weight:bold}
+.check{color:var(--red);margin-right:10px}
+
+.cta{
+margin:0 8% 80px;padding:65px 25px;text-align:center;
+border-radius:30px;background:linear-gradient(135deg,#a50013,#df001d);
+color:white
+}
+.cta h2{font-size:50px;margin-bottom:15px}
+.cta p{margin-bottom:25px}
+
+.contact{background:var(--light)}
+.contact-box{
+max-width:800px;margin:auto;
+display:grid;grid-template-columns:1fr 1fr;gap:20px
+}
+.contact-card{
+background:white;padding:30px;border-radius:20px;
+border:1px solid #eee
+}
+.contact-card h3{color:var(--red);margin-bottom:8px}
+.contact-card a{color:#111;text-decoration:none}
+
+footer{
+background:#111;color:white;text-align:center;padding:45px 20px
+}
+footer .logo{margin-bottom:10px}
+footer p{color:#aaa}
+
+@media(max-width:750px){
+.hero{flex-direction:column;text-align:center;padding-top:110px}
+.hero p{margin-left:auto;margin-right:auto}
+.bottle{width:290px;height:420px}
+.grid,.about,.contact-box{grid-template-columns:1fr}
+nav a{margin-left:10px;font-size:13px}
+section{padding:70px 6%}
+.about h2{font-size:40px}
+.cta{margin:0 6% 60px}
+.cta h2{font-size:38px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="nav">
+<div class="logo">CLEAR<span>A</span></div>
+<div>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-text">
+<div class="badge">PAKISTAN NO. 1 BRAND</div>
+
+<h1>Pure Water.<br><span>Pure Life.</span></h1>
+
+<p>
+Experience refreshing drinking water with CLEARA.
+Pure, fresh and made for every moment.
+</p>
+
+<a href="#products" class="btn red">View Products</a>
+<a href="#contact" class="btn white">Contact Us</a>
+</div>
+
+<div class="bottle">
+<img src="cleara-bottle.jpg" alt="CLEARA Water Bottle">
+</div>
+</section>
+
+<section class="products" id="products">
+
+<div class="title">
+<small>OUR PRODUCTS</small>
+<h2>Choose CLEARA</h2>
+<p>Premium drinking water for your everyday needs.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-img">
+<img src="cleara-bottle.jpg" alt="CLEARA 500 ML">
+</div>
+<h3>CLEARA 500 ML</h3>
+<p>Pack of 12 Bottles</p>
+<div class="price">Rs. 320</div>
+<a href="tel:03162818110" class="btn red">Order Now</a>
+</div>
+
+<div class="card">
+<div class="card-img">
+<img src="cleara-bottle.jpg" alt="CLEARA 1.5 Litre">
+</div>
+<h3>CLEARA 1.5 Litre</h3>
+<p>Pack of 6 Bottles</p>
+<div class="price">Rs. 320</div>
+<a href="tel:03162818110" class="btn red">Order Now</a>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+
+<div class="about">
+
+<div>
+<small style="color:#c90016;font-weight:bold">ABOUT CLEARA</small>
+<h2>Freshness you can trust.</h2>
+
+<p>
+CLEARA brings refreshing premium drinking water
+for your everyday life and family moments.
+</p>
+
+<div class="feature"><span class="check">✓</span> Premium Drinking Water</div>
+<div class="feature"><span class="check">✓</span> Fresh & Refreshing</div>
+<div class="feature"><span class="check">✓</span> Convenient Pack Sizes</div>
+</div>
+
+<div class="bottle">
+<img src="cleara-bottle.jpg" alt="CLEARA">
+</div>
+
+</div>
+</section>
+
+<div class="cta">
+<h2>Stay Fresh. Stay CLEARA.</h2>
+<p>Get in touch with CLEARA today.</p>
+<a href="tel:03162818110" class="btn white">0316-2818110</a>
+</div>
+
+<section class="contact" id="contact">
+
+<div class="title">
+<small>GET IN TOUCH</small>
+<h2>Contact CLEARA</h2>
+<p>For orders and business enquiries.</p>
+</div>
+
+<div class="contact-box">
+
+<div class="contact-card">
+<h3>Phone</h3>
+<a href="tel:03162818110">0316-2818110</a>
+</div>
+
+<div class="contact-card">
+<h3>Email</h3>
+<a href="mailto:watercleara@gmail.com">
+watercleara@gmail.com
+</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="logo">CLEARA</div>
+<p>Pure Water. Pure Life.</p>
+<p style="margin-top:20px">© 2026 CLEARA Water. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
